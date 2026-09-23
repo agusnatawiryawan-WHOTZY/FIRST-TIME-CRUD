@@ -1,0 +1,16 @@
+#contTabelSiswa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    flex-direction: column;
+    gap: .8rem;
+    padding-top: 5rem;
+}
+#tabelSiswaMain tr,td,th{
+    border: 1px solid black;
+    padding: 1rem;
+}
+#tabelSiswaMain td img{
+    width: 5rem;
+}

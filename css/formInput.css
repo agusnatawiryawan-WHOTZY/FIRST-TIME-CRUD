@@ -1,0 +1,16 @@
+#formInputCont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    height: 100%;
+    flex-direction: column;
+    padding-top: 5rem;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: 2rem;
+    box-shadow: 1px 3px 5px rgba(0, 0, 0, 0.08);
+}
